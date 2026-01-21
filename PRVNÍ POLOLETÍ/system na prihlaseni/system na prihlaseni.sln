@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "system na prihlaseni", "system na prihlaseni\system na prihlaseni.csproj", "{AADBE97D-E927-46EE-861B-08DC4C9008DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AADBE97D-E927-46EE-861B-08DC4C9008DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AADBE97D-E927-46EE-861B-08DC4C9008DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AADBE97D-E927-46EE-861B-08DC4C9008DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AADBE97D-E927-46EE-861B-08DC4C9008DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
